@@ -29,7 +29,7 @@ For example, Genesis 1:1 is stored at:
 This audio dataset was synthetically generated using AI text-to-speech rather than human narration:
 
 - **Script:** [`build_audio.sh`](https://github.com/accordbible/data/blob/main/scripts/audio/build_audio.sh)
-- **Speech Model:** [`phonon:40m-en`](https://ollama.com/) running locally via [Ollama](https://ollama.com/) (voice: `Edwin`)
+- **Speech Model:** [`phonon:40m-en`](https://ollama.com/library/phonon) running locally via [Ollama](https://ollama.com/) (voice: `Edwin`)
 - **Encoding:** Generated WAV output converted to MP3 using `ffmpeg` (`-codec:a libmp3lame -qscale:a 2`)
 - **Source Text:** Plain verse text read from `UST.bible` (`VersesPlain` table), with markup tags stripped before synthesis
 
